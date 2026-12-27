@@ -62,4 +62,10 @@ Right-click for the output device, window size and other options. Drag the body 
 .\tools\build.ps1
 ```
 
+## License
+
+Copyright (C) 2026 keipero
+
+Kei-Loudness is free software under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only). You may use, modify and redistribute it, but if you distribute a modified version you must provide its source code under the same license. It comes without any warranty.
+
 The Windows build bundles Python, Qt / PySide6 (LGPLv3), NumPy, SciPy and PyAudioWPatch. Their license texts are in its `licenses` folder.
